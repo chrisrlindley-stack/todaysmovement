@@ -75,6 +75,19 @@
     image.src = candidates[0];
   }
 
+  function renderStructuredData(workout, releaseHour) {
+    const script = document.getElementById("daily-schema");
+    if (!script) return;
+    try {
+      const graph = JSON.parse(script.textContent);
+      script.textContent = JSON.stringify(
+        TM.updateDailyGraph(graph, workout, releaseHour)
+      ).replace(/</g, String.fromCharCode(92) + "u003c");
+    } catch (error) {
+      // Search metadata should never prevent the workout from showing.
+    }
+  }
+
   function render(workout) {
     current = workout;
     started = false;
@@ -155,7 +168,10 @@
         new Date(),
         data.release_hour
       );
-      if (workout) render(workout);
+      if (workout) {
+        render(workout);
+        renderStructuredData(workout, data.release_hour);
+      }
       else showPoster(["poster.jpg"]);
     })
     .catch(function () {

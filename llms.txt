@@ -1,0 +1,20 @@
+# Today's Movement
+
+> A free daily home workout from Vail Healthspan, part of Vail Health. A coach picks one workout each day.
+
+## Key facts
+
+* Each workout has one short video to follow along with and 5 simple bodyweight moves.
+* The workouts are done at home, at your own pace, with little or no equipment.
+* They are easy to start, and no experience is needed.
+* The January Challenge begins with the workout for January 1, 2027.
+* A new workout appears every evening at 7 PM Mountain Time (America/Denver). This is the workout for the following calendar day.
+* If a new workout is not ready, the site shows the most recent one available.
+* The workouts are free, and you do not need to sign up.
+* The site shows only one workout at a time.
+
+## Links
+
+* [Today's Movement](https://todaysmovement.com/): Watch today's workout and see the 5 moves.
+* [Vail Healthspan](https://www.vailhealthspan.com): The team whose coach plans each workout.
+* [Sitemap](https://todaysmovement.com/sitemap.xml): The site's main address.

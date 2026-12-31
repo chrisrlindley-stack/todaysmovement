@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# AI search, answer and other named crawlers
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: GrokBot
+User-agent: Grok
+User-agent: xAI
+Allow: /
+
 Sitemap: https://todaysmovement.com/sitemap.xml

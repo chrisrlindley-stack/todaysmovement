@@ -206,6 +206,59 @@ h1 {
   font-weight: 650;
 }
 
+.about,
+.faq {
+  margin: 28px 0 0;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+}
+
+.about h2,
+.faq h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.about p {
+  margin: 0;
+}
+
+.faq-item + .faq-item {
+  margin-top: 14px;
+}
+
+.faq-question {
+  margin: 0 0 2px;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.faq-answer {
+  margin: 0;
+  color: var(--muted);
+}
+
+.home-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-link:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
 @media (min-width: 640px) {
   body {
     padding: 28px 16px 40px;

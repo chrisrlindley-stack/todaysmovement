@@ -3,35 +3,206 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Today's Movement</title>
-    <meta name="description" content="One workout, picked for you. Press play and move. A new workout every evening at 7 PM MT.">
+    <title>Today's Workout: Free Daily Home Workout | Today's Movement</title>
+    <meta name="description" content="Today's workout is a free daily workout video: a simple workout at home with 5 moves. Join the January Challenge from Vail Healthspan at your own pace.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Vail Healthspan">
     <meta name="theme-color" content="#0f3d32">
     <meta name="color-scheme" content="light">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Today's Movement">
-    <meta property="og:title" content="Today's Movement">
-    <meta property="og:description" content="One workout, picked for you. Press play and move.">
+    <meta property="og:title" content="Today's Workout: Free Daily Home Workout | Today's Movement">
+    <meta property="og:description" content="Today's workout is a free daily workout video: a simple workout at home with 5 moves. Join the January Challenge from Vail Healthspan at your own pace.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="og.jpg">
+    <meta property="og:site_name" content="Today's Movement">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://todaysmovement.com/">
+    <meta property="og:image" content="https://todaysmovement.com/og.jpg">
+    <meta property="og:image:secure_url" content="https://todaysmovement.com/og.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Today's Movement in green lettering above gray mountains with a winding river">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Today's Movement">
-    <meta name="twitter:description" content="One workout, picked for you. Press play and move.">
-    <meta name="twitter:image" content="og.jpg">
+    <meta name="twitter:title" content="Today's Workout: Free Daily Home Workout | Today's Movement">
+    <meta name="twitter:description" content="Today's workout is a free daily workout video: a simple workout at home with 5 moves. Join the January Challenge from Vail Healthspan at your own pace.">
+    <meta name="twitter:image" content="https://todaysmovement.com/og.jpg">
+    <meta name="twitter:image:alt" content="Today's Movement in green lettering above gray mountains with a winding river">
     <link rel="canonical" href="https://todaysmovement.com/">
     <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="describedby" href="/llms.txt" type="text/plain">
     <link rel="stylesheet" href="styles.css">
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="daily-schema">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Today's Movement",
-        "description": "One workout, picked for you. Press play and move. A new workout every evening at 7 PM MT.",
-        "url": "https://todaysmovement.com/"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.vailhealthspan.com/#organization",
+            "name": "Vail Healthspan",
+            "url": "https://www.vailhealthspan.com",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Vail Health",
+              "url": "https://www.vailhealth.com"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://todaysmovement.com/#website",
+            "name": "Today's Movement",
+            "url": "https://todaysmovement.com/",
+            "description": "Today's workout is a free daily workout video: a simple workout at home with 5 moves. Join the January Challenge from Vail Healthspan at your own pace.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://www.vailhealthspan.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://todaysmovement.com/#webpage",
+            "name": "Today's Workout: Free Daily Home Workout | Today's Movement",
+            "description": "Today's workout is a free daily workout video: a simple workout at home with 5 moves. Join the January Challenge from Vail Healthspan at your own pace.",
+            "url": "https://todaysmovement.com/",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "isPartOf": {
+              "@id": "https://todaysmovement.com/#website"
+            },
+            "publisher": {
+              "@id": "https://www.vailhealthspan.com/#organization"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://todaysmovement.com/og.jpg",
+              "width": 1200,
+              "height": 630,
+              "caption": "Today's Movement in green lettering above gray mountains with a winding river"
+            },
+            "mainEntity": {
+              "@id": "https://todaysmovement.com/#workout"
+            },
+            "dateModified": "2026-12-31",
+            "video": {
+              "@id": "https://todaysmovement.com/#video"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://todaysmovement.com/#faq",
+            "isPartOf": {
+              "@id": "https://todaysmovement.com/#webpage"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "When does the new workout appear?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every evening at 7 PM Mountain Time. If a new workout is not ready yet, you will see the most recent one."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need equipment?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You need little or no equipment. Each workout has 5 simple bodyweight moves you can do at home."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is it free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Today's Movement is free, and you do not need to sign up."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long is it?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Each video is short, usually about a minute. Do the 5 moves at your own pace and take the time you need."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "VideoObject",
+            "@id": "https://todaysmovement.com/#video",
+            "name": "Day 1 of the January Challenge: follow along workout at home",
+            "description": "Day 1 of the January Challenge from Vail Healthspan. A coach picked these simple moves: Lateral lunge, Bodyweight good morning, Standing cross-body march, Modified floor push-up, Glute bridge. Do them at home, at your own pace.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/6uFq2qo3J3g/maxresdefault.jpg"
+            ],
+            "uploadDate": "2026-12-31",
+            "embedUrl": "https://www.youtube.com/embed/6uFq2qo3J3g",
+            "contentUrl": "https://www.youtube.com/shorts/6uFq2qo3J3g",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://www.vailhealthspan.com/#organization"
+            },
+            "publisher": {
+              "@id": "https://www.vailhealthspan.com/#organization"
+            }
+          },
+          {
+            "@type": [
+              "ExercisePlan",
+              "HowTo"
+            ],
+            "@id": "https://todaysmovement.com/#workout",
+            "name": "Day 1 of the January Challenge",
+            "description": "Simple bodyweight moves at home, with little or no equipment. It is easy to start, and no experience is needed. Go at your own pace.",
+            "exerciseType": "Bodyweight exercise",
+            "url": "https://todaysmovement.com/",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "author": {
+              "@id": "https://www.vailhealthspan.com/#organization"
+            },
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Lateral lunge",
+                "text": "Lateral lunge: 3x8 each side"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Bodyweight good morning",
+                "text": "Bodyweight good morning: 3x10"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Standing cross-body march",
+                "text": "Standing cross-body march: 3x8 each side"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Modified floor push-up",
+                "text": "Modified floor push-up: 2x6-8"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 5,
+                "name": "Glute bridge",
+                "text": "Glute bridge: 3x10"
+              }
+            ],
+            "video": {
+              "@id": "https://todaysmovement.com/#video"
+            }
+          }
+        ]
       }
     </script>
   </head>
@@ -88,8 +259,35 @@
         </li>
       </ol>
 
-      <p class="shield" id="shield">Today's shield: Movement. Every rep helps you stay strong. Keep moving through your day.</p>
+      <p class="shield" id="shield">Today&#39;s shield: Movement. Every rep helps you stay strong. Keep moving through your day.</p>
       <p class="quiet">A new workout every evening at 7&nbsp;PM&nbsp;MT.</p>
+
+      <section class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About today's workout</h2>
+        <p id="intro">Today's Movement gives you one free daily home workout, picked by a Vail Healthspan coach. Follow the short video with 5 simple moves at home, at your own pace. It is easy to start, and no experience is needed.</p>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Questions</h2>
+        <!-- FAQ:start -->
+        <div class="faq-item">
+          <h3 class="faq-question">When does the new workout appear?</h3>
+          <p class="faq-answer">Every evening at 7 PM Mountain Time. If a new workout is not ready yet, you will see the most recent one.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">Do I need equipment?</h3>
+          <p class="faq-answer">You need little or no equipment. Each workout has 5 simple bodyweight moves you can do at home.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">Is it free?</h3>
+          <p class="faq-answer">Yes. Today's Movement is free, and you do not need to sign up.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question">How long is it?</h3>
+          <p class="faq-answer">Each video is short, usually about a minute. Do the 5 moves at your own pace and take the time you need.</p>
+        </div>
+        <!-- FAQ:end -->
+      </section>
 
       <footer class="footer">
         <a class="coach" href="https://www.vailhealthspan.com">Planned by a Vail Healthspan coach</a>
@@ -97,7 +295,7 @@
     </main>
 
     <noscript>
-      <p class="page">Turn on JavaScript to load today's workout. Day 1 is shown above.</p>
+      <p class="page"><a href="https://www.youtube.com/shorts/6uFq2qo3J3g">Watch Day 1 of the January Challenge on YouTube</a></p>
     </noscript>
 
     <script src="schedule.js" defer></script>
