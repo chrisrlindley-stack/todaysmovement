@@ -33,6 +33,48 @@
     });
   }
 
+  function posterCandidates(workout) {
+    const candidates = [];
+    const custom = text(workout.poster_url);
+    const id = text(workout.youtube_id);
+    if (custom) candidates.push(custom);
+    if (id && id !== "TBD" && /^[A-Za-z0-9_-]{11}$/.test(id)) {
+      const base = "https://i.ytimg.com/vi/" + encodeURIComponent(id) + "/";
+      candidates.push(base + "maxresdefault.jpg", base + "hqdefault.jpg");
+    }
+    if (!candidates.includes("poster.jpg")) candidates.push("poster.jpg");
+    return candidates;
+  }
+
+  function showPoster(candidates) {
+    const image = playButton.querySelector("img");
+    if (!image) return;
+    let index = 0;
+
+    function next() {
+      image.style.visibility = "hidden";
+      index += 1;
+      if (index < candidates.length) {
+        image.src = candidates[index];
+      } else {
+        image.removeAttribute("src");
+      }
+    }
+
+    image.onerror = next;
+    image.onload = function () {
+      const source = candidates[index];
+      // A missing YouTube thumbnail can load as a 120x90 placeholder.
+      if (source.indexOf("https://i.ytimg.com/") === 0 && image.naturalWidth <= 120) {
+        next();
+        return;
+      }
+      image.style.visibility = "";
+    };
+    image.style.visibility = "hidden";
+    image.src = candidates[0];
+  }
+
   function render(workout) {
     current = workout;
     started = false;
@@ -44,9 +86,7 @@
       ? "Today's shield: " + shield + ". " + line
       : line;
 
-    const poster = text(workout.poster_url) || "poster.jpg";
-    const image = playButton.querySelector("img");
-    if (image) image.src = poster;
+    showPoster(posterCandidates(workout));
     playButton.hidden = false;
     const existing = player.querySelector("iframe, video");
     if (existing) existing.remove();
@@ -116,8 +156,10 @@
         data.release_hour
       );
       if (workout) render(workout);
+      else showPoster(["poster.jpg"]);
     })
     .catch(function () {
       // The page already shows Day 1 if the data file cannot load.
+      showPoster(["poster.jpg"]);
     });
 })();

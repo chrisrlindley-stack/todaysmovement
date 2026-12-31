@@ -24,7 +24,6 @@
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preload" href="poster.jpg" as="image">
     <link rel="stylesheet" href="styles.css">
     <script type="application/ld+json">
       {
@@ -44,10 +43,9 @@
 
       <div class="player" id="player">
         <button class="stage" id="play" type="button" aria-label="Press play to start today's workout">
-          <img src="poster.jpg" alt="" width="720" height="1280">
+          <img alt="" width="720" height="1280" fetchpriority="high" referrerpolicy="no-referrer">
           <span class="play-ui">
-            <span class="play-icon" aria-hidden="true"></span>
-            <span class="play-text">Press play</span>
+            <span class="play-text"><span class="play-icon" aria-hidden="true">▶</span>Press play</span>
           </span>
         </button>
       </div>
