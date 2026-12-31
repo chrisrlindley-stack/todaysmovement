@@ -35,12 +35,12 @@ test("during January 1 before 7 PM MT, Day 1 stays up", () => {
 
 test("Days 2 through 7 appear with their own videos at 7 PM MT the evening before", () => {
   const expected = [
-    ["2027-01-02", "RFyJ_mE3IqY"],
-    ["2027-01-03", "awKKIcj8h7Q"],
-    ["2027-01-04", "-mzLGmB0Ljg"],
-    ["2027-01-05", "XlslUn28P9M"],
-    ["2027-01-06", "0Zy_B3ALxOA"],
-    ["2027-01-07", "DBsfxL_kjVI"],
+    ["2027-01-02", "rujPi1f_lB4"],
+    ["2027-01-03", "d25WyS6UXME"],
+    ["2027-01-04", "Y1pNGhUNQLI"],
+    ["2027-01-05", "cUglf7gecks"],
+    ["2027-01-06", "RCNUIy_RgME"],
+    ["2027-01-07", "Hwfm9rESlxw"],
   ];
   expected.forEach(([date, id], index) => {
     const release = new Date(date + "T02:00:00Z"); // 7 PM MST the evening before
@@ -81,7 +81,7 @@ test("an mp4 counts as released even when the YouTube id is TBD", () => {
 test("after the last entry, the most recent past day is used, then the last released day", () => {
   const workout = pick("2027-01-10T18:00:00Z");
   assert.equal(workout.date, "2027-01-07");
-  assert.equal(workout.youtube_id, "DBsfxL_kjVI");
+  assert.equal(workout.youtube_id, "Hwfm9rESlxw");
 
   const workouts = data.workouts.map((item) =>
     item.date === "2027-01-07" ? { ...item, youtube_id: "TBD" } : item
