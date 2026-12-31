@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Today's Movement</title>
+    <meta name="description" content="One workout, picked for you. Press play and move. A new workout every evening at 7 PM MT.">
+    <meta name="theme-color" content="#0f3d32">
+    <meta name="color-scheme" content="light">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Today's Movement">
+    <meta property="og:title" content="Today's Movement">
+    <meta property="og:description" content="One workout, picked for you. Press play and move.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Today's Movement">
+    <meta name="twitter:description" content="One workout, picked for you. Press play and move.">
+    <meta name="twitter:image" content="og.jpg">
+    <link rel="canonical" href="https://todaysmovement.com/">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" href="poster.jpg" as="image">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Today's Movement",
+        "description": "One workout, picked for you. Press play and move. A new workout every evening at 7 PM MT.",
+        "url": "https://todaysmovement.com/"
+      }
+    </script>
+  </head>
+  <body>
+    <main class="page">
+      <p class="wordmark">Today's Movement</p>
+      <h1 id="day-label">Day 1 of the January Challenge</h1>
+      <p class="subline">Today's workout. Just press play.</p>
+
+      <div class="player" id="player">
+        <button class="stage" id="play" type="button" aria-label="Press play to start today's workout">
+          <img src="poster.jpg" alt="" width="720" height="1280">
+          <span class="play-ui">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span class="play-text">Press play</span>
+          </span>
+        </button>
+      </div>
+
+      <ol class="moves" id="moves">
+        <li>
+          <span class="move-number">1</span>
+          <span class="move-body">
+            <span class="move-name">Lateral lunge</span>
+            <span class="move-reps">3x8 each side</span>
+          </span>
+        </li>
+        <li>
+          <span class="move-number">2</span>
+          <span class="move-body">
+            <span class="move-name">Bodyweight good morning</span>
+            <span class="move-reps">3x10</span>
+          </span>
+        </li>
+        <li>
+          <span class="move-number">3</span>
+          <span class="move-body">
+            <span class="move-name">Standing cross-body march</span>
+            <span class="move-reps">3x8 each side</span>
+          </span>
+        </li>
+        <li>
+          <span class="move-number">4</span>
+          <span class="move-body">
+            <span class="move-name">Modified floor push-up</span>
+            <span class="move-reps">2x6-8</span>
+          </span>
+        </li>
+        <li>
+          <span class="move-number">5</span>
+          <span class="move-body">
+            <span class="move-name">Glute bridge</span>
+            <span class="move-reps">3x10</span>
+          </span>
+        </li>
+      </ol>
+
+      <p class="shield" id="shield">Today's shield: Movement. Every rep helps you stay strong. Keep moving through your day.</p>
+      <p class="quiet">A new workout every evening at 7&nbsp;PM&nbsp;MT.</p>
+
+      <footer class="footer">
+        <a class="coach" href="https://www.vailhealthspan.com">Planned by a Vail Healthspan coach</a>
+      </footer>
+    </main>
+
+    <noscript>
+      <p class="page">Turn on JavaScript to load today's workout. Day 1 is shown above.</p>
+    </noscript>
+
+    <script src="schedule.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

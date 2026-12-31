@@ -1,0 +1,123 @@
+(function () {
+  const player = document.getElementById("player");
+  const playButton = document.getElementById("play");
+  const dayLabel = document.getElementById("day-label");
+  const movesList = document.getElementById("moves");
+  const shieldLine = document.getElementById("shield");
+
+  let current = null;
+  let started = false;
+
+  function text(value) {
+    return typeof value === "string" ? value.trim() : "";
+  }
+
+  function renderMoves(moves) {
+    movesList.replaceChildren();
+    (moves || []).forEach(function (move, index) {
+      const item = document.createElement("li");
+      const number = document.createElement("span");
+      number.className = "move-number";
+      number.textContent = String(index + 1);
+      const body = document.createElement("span");
+      body.className = "move-body";
+      const name = document.createElement("span");
+      name.className = "move-name";
+      name.textContent = text(move.name);
+      const reps = document.createElement("span");
+      reps.className = "move-reps";
+      reps.textContent = text(move.sets_reps);
+      body.append(name, reps);
+      item.append(number, body);
+      movesList.append(item);
+    });
+  }
+
+  function render(workout) {
+    current = workout;
+    started = false;
+    dayLabel.textContent = text(workout.day_label) || "Today's workout";
+    renderMoves(workout.moves);
+    const shield = text(workout.shield);
+    const line = text(workout.closing_line);
+    shieldLine.textContent = shield
+      ? "Today's shield: " + shield + ". " + line
+      : line;
+
+    const poster = text(workout.poster_url) || "poster.jpg";
+    const image = playButton.querySelector("img");
+    if (image) image.src = poster;
+    playButton.hidden = false;
+    const existing = player.querySelector("iframe, video");
+    if (existing) existing.remove();
+  }
+
+  function startYoutube(id) {
+    const frame = document.createElement("iframe");
+    frame.src =
+      "https://www.youtube-nocookie.com/embed/" +
+      encodeURIComponent(id) +
+      "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+    frame.title = "Today's workout video";
+    frame.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.setAttribute("width", "100%");
+    frame.setAttribute("height", "100%");
+    playButton.hidden = true;
+    player.append(frame);
+  }
+
+  function startMp4(url, poster) {
+    const video = document.createElement("video");
+    video.src = url;
+    video.poster = poster || "poster.jpg";
+    video.controls = true;
+    video.playsInline = true;
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+    video.preload = "metadata";
+    playButton.hidden = true;
+    player.append(video);
+    const playAttempt = video.play();
+    if (playAttempt && typeof playAttempt.catch === "function") {
+      playAttempt.catch(function () {});
+    }
+  }
+
+  function startPlayback() {
+    if (!current || started) return;
+    started = true;
+    const mp4 = text(current.mp4_url);
+    if (mp4) {
+      startMp4(mp4, text(current.poster_url));
+      return;
+    }
+    const id = text(current.youtube_id);
+    if (/^[A-Za-z0-9_-]{11}$/.test(id)) {
+      startYoutube(id);
+      return;
+    }
+    started = false;
+  }
+
+  playButton.addEventListener("click", startPlayback);
+
+  fetch("workouts.json", { cache: "no-cache" })
+    .then(function (response) {
+      if (!response.ok) throw new Error("Could not load workouts");
+      return response.json();
+    })
+    .then(function (data) {
+      const workout = TM.selectWorkout(
+        data.workouts,
+        new Date(),
+        data.release_hour
+      );
+      if (workout) render(workout);
+    })
+    .catch(function () {
+      // The page already shows Day 1 if the data file cannot load.
+    });
+})();

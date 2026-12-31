@@ -1,0 +1,104 @@
+{
+  "timezone": "America/Denver",
+  "release_hour": 19,
+  "workouts": [
+    {
+      "date": "2027-01-01",
+      "day_label": "Day 1 of the January Challenge",
+      "youtube_id": "6uFq2qo3J3g",
+      "moves": [
+        { "name": "Lateral lunge", "sets_reps": "3x8 each side" },
+        { "name": "Bodyweight good morning", "sets_reps": "3x10" },
+        { "name": "Standing cross-body march", "sets_reps": "3x8 each side" },
+        { "name": "Modified floor push-up", "sets_reps": "2x6-8" },
+        { "name": "Glute bridge", "sets_reps": "3x10" }
+      ],
+      "shield": "Movement",
+      "closing_line": "Every rep helps you stay strong. Keep moving through your day."
+    },
+    {
+      "date": "2027-01-02",
+      "day_label": "Day 2 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Bodyweight squat", "sets_reps": "3x10" },
+        { "name": "Wall push-up", "sets_reps": "3x10" },
+        { "name": "Hip hinge wall tap", "sets_reps": "3x10" },
+        { "name": "Countertop shoulder taps", "sets_reps": "3x8 each side" },
+        { "name": "Multidirectional clock taps", "sets_reps": "2x6 each side" }
+      ],
+      "shield": "Fueling",
+      "closing_line": "You worked your muscles today. Give them a good meal to keep building strength."
+    },
+    {
+      "date": "2027-01-03",
+      "day_label": "Day 3 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Sit-to-stand", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Modified side plank", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Supported single-leg deadlift", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Countertop plank", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Single-leg balance", "sets_reps": "Sets and reps are on screen" }
+      ],
+      "shield": "Recovery",
+      "closing_line": "Your body rebuilds as you rest. Take it easy tonight and get a good night's sleep."
+    },
+    {
+      "date": "2027-01-04",
+      "day_label": "Day 4 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Supported split squat", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Forearm plank", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Standing hip extension", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Seated march", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Multidirectional stepping", "sets_reps": "Sets and reps are on screen" }
+      ],
+      "shield": "Social Engagement",
+      "closing_line": "Invite a friend to join you for a walk or a workout. Moving is better together."
+    },
+    {
+      "date": "2027-01-05",
+      "day_label": "Day 5 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Slow eccentric sit-to-stand", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Standing hamstring curl", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Heel slides", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Heel-to-toe walking", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Calf raise", "sets_reps": "Sets and reps are on screen" }
+      ],
+      "shield": "Connection to Nature",
+      "closing_line": "Take your steady steps outside. Enjoy some fresh air and a little daylight."
+    },
+    {
+      "date": "2027-01-06",
+      "day_label": "Day 6 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Wall sit", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Hip abduction", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Dead bug", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Lateral stepping", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Tibialis raise", "sets_reps": "Sets and reps are on screen" }
+      ],
+      "shield": "Mindset",
+      "closing_line": "Remember why you started. Hold steady. Every bit of effort counts."
+    },
+    {
+      "date": "2027-01-07",
+      "day_label": "Day 7 of the January Challenge",
+      "youtube_id": "TBD",
+      "moves": [
+        { "name": "Fast sit-to-stand", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Hip circles", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Bird dog", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Tandem stance", "sets_reps": "Sets and reps are on screen" },
+        { "name": "Bent-knee calf raise", "sets_reps": "Sets and reps are on screen" }
+      ],
+      "shield": "Adaptive Stress",
+      "closing_line": "You took on a challenge today. Now rest, recover, and come back stronger."
+    }
+  ]
+}
