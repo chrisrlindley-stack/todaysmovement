@@ -19,7 +19,7 @@ test("before 7 PM MT on Dec 31, with no earlier entry, the first workout is show
   // 6:59 PM MST on Dec 31, 2026 is 01:59 UTC on Jan 1, 2027
   const workout = pick("2027-01-01T01:59:00Z");
   assert.equal(workout.date, "2027-01-01");
-  assert.equal(workout.youtube_id, "6uFq2qo3J3g");
+  assert.equal(workout.youtube_id, "IlGzOKXycdI");
 });
 
 test("at 7 PM MT on Dec 31, January 1 is the active day", () => {
@@ -92,5 +92,5 @@ test("after the last entry, the most recent past day is used, then the last rele
 
 test("TBD is not a released video", () => {
   assert.equal(TM.isReleased({ youtube_id: "TBD" }), false);
-  assert.equal(TM.isReleased({ youtube_id: "6uFq2qo3J3g" }), true);
+  assert.equal(TM.isReleased({ youtube_id: "IlGzOKXycdI" }), true);
 });

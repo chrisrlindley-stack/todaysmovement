@@ -85,7 +85,7 @@ test("the initial page has no river image or river preload and no YouTube iframe
 
 test("Day 1 shows its own YouTube thumbnail and loads the player only after a tap", async () => {
   const { image, elements } = await load();
-  assert.deepEqual(image.sources, [youtube("6uFq2qo3J3g", "maxresdefault")]);
+  assert.deepEqual(image.sources, [youtube("IlGzOKXycdI", "maxresdefault")]);
   assert.equal(image.style.visibility, "hidden");
   image.naturalWidth = 1280;
   image.onload();
@@ -94,7 +94,7 @@ test("Day 1 shows its own YouTube thumbnail and loads the player only after a ta
 
   elements.play.listeners.click();
   assert.equal(elements.player.children.length, 1);
-  assert.match(elements.player.children[0].src, /^https:\/\/www\.youtube-nocookie\.com\/embed\/6uFq2qo3J3g\?/);
+  assert.match(elements.player.children[0].src, /^https:\/\/www\.youtube-nocookie\.com\/embed\/IlGzOKXycdI\?/);
 });
 
 test("each released day shows its own thumbnail, including ids starting with a hyphen", async () => {
@@ -126,7 +126,7 @@ test("missing or TBD video ids use poster.jpg unless poster_url is set", async (
 test("load errors fall back to hqdefault and then poster.jpg", async () => {
   const { image } = await load();
   image.onerror();
-  assert.equal(image.src, youtube("6uFq2qo3J3g", "hqdefault"));
+  assert.equal(image.src, youtube("IlGzOKXycdI", "hqdefault"));
   assert.equal(image.style.visibility, "hidden");
   image.onerror();
   assert.equal(image.src, "poster.jpg");
@@ -137,8 +137,8 @@ test("load errors fall back to hqdefault and then poster.jpg", async () => {
   image.onerror();
   assert.equal(image.src, undefined);
   assert.deepEqual(image.sources, [
-    youtube("6uFq2qo3J3g", "maxresdefault"),
-    youtube("6uFq2qo3J3g", "hqdefault"),
+    youtube("IlGzOKXycdI", "maxresdefault"),
+    youtube("IlGzOKXycdI", "hqdefault"),
     "poster.jpg",
   ]);
 });
@@ -147,7 +147,7 @@ test("a 120px YouTube placeholder is skipped even when the image loads", async (
   const { image } = await load();
   image.naturalWidth = 120;
   image.onload();
-  assert.equal(image.src, youtube("6uFq2qo3J3g", "hqdefault"));
+  assert.equal(image.src, youtube("IlGzOKXycdI", "hqdefault"));
   assert.equal(image.style.visibility, "hidden");
   image.naturalWidth = 480;
   image.onload();
@@ -161,7 +161,7 @@ test("a 120px YouTube placeholder is skipped even when the image loads", async (
 test("a failed custom poster falls back to the YouTube thumbnail", async () => {
   const { image } = await load({ overrides: { poster_url: "videos/missing.jpg" } });
   image.onerror();
-  assert.equal(image.src, youtube("6uFq2qo3J3g", "maxresdefault"));
+  assert.equal(image.src, youtube("IlGzOKXycdI", "maxresdefault"));
 });
 
 test("if the workout data cannot load, the final fallback image is used", async () => {
