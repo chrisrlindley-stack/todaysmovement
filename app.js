@@ -179,3 +179,47 @@
       showPoster(["poster.jpg"]);
     });
 })();
+
+(function () {
+  const form = document.getElementById("signup-form");
+  if (!form) return;
+  const input = document.getElementById("signup-email");
+  const button = document.getElementById("signup-submit");
+  const status = document.getElementById("signup-status");
+  let pending = false;
+
+  form.addEventListener("submit", function (event) {
+    if (!window.fetch || !window.URLSearchParams) return;
+    event.preventDefault();
+    if (pending || !form.reportValidity()) return;
+
+    const body = new URLSearchParams();
+    body.set(input.name, input.value.trim());
+    pending = true;
+    button.disabled = true;
+    button.textContent = "Sending...";
+    status.textContent = "";
+    form.setAttribute("aria-busy", "true");
+
+    fetch(form.action, {
+      method: "POST",
+      mode: "no-cors",
+      credentials: "omit",
+      body: body
+    })
+      .then(function () {
+        form.hidden = true;
+        status.textContent = "You're in! Check your inbox to confirm.";
+        status.focus({ preventScroll: true });
+      })
+      .catch(function () {
+        status.textContent = "We couldn't send your signup. Check your connection and try again.";
+      })
+      .finally(function () {
+        pending = false;
+        button.disabled = false;
+        button.textContent = "Send me the workout";
+        form.removeAttribute("aria-busy");
+      });
+  });
+})();

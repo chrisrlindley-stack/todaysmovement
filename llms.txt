@@ -11,6 +11,7 @@
 * A new workout appears every evening at 7 PM Mountain Time (America/Denver). This is the workout for the following calendar day.
 * If a new workout is not ready, the site shows the most recent one available.
 * The workouts are free, and you do not need to sign up.
+* Visitors can optionally sign up for a free daily email with one short workout video, sent at 7 PM Mountain Time, and can unsubscribe anytime.
 * The site shows only one workout at a time.
 
 ## Links
